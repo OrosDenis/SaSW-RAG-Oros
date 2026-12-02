@@ -1,0 +1,10 @@
+{
+  "ollama_url": "http://127.0.0.1:11435",
+  "chat_model": "qwen3:8b",
+  "embedding_model": "nomic-embed-text:latest",
+  "ontology_path": "C:/Users/denis/OneDrive/Počítač/insurance_rag/ontology/insurance_pyramid.owl",
+  "top_k": 8,
+  "chunk_size": 1100,
+  "chunk_overlap": 160,
+  "starter_pack_registered": true
+}

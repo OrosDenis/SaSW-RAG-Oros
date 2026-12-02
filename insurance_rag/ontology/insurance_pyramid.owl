@@ -1,0 +1,1264 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns="http://example.org/insurance-pyramid#"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TraineeLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TraineeLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#EntryLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N27560f863748472a92a91a173d3d3f92">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#LifeInsurancePolicy"/>
+    <rdf:rest rdf:nodeID="N2850a59281e6420682721f6ad3cd4252"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#OverrideFrom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>OverrideFrom</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:comment>The downline agent whose sale generated an override commission.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbdfe2c54493b41f2bd62d61bc7c592ab">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N27560f863748472a92a91a173d3d3f92"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f4d5948dfa340979f0869ac2edc6457">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Na76881c6f7814bc98b63c70a1ef81b14"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7b30ad133039467193047d07c6aeb44a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#LifeInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HeldBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>HeldBy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#BelongsToLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>BelongsToLevel</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <rdfs:comment>The tier of the pyramid an agent occupies.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PremiumAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>PremiumAmount</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#David_Senior">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#SeniorAgent"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Mid"/>
+    <RecruitedBy rdf:resource="http://example.org/insurance-pyramid#Clara_Trainer"/>
+    <EarnsCommission rdf:resource="http://example.org/insurance-pyramid#Comm_2"/>
+    <PaysFee rdf:resource="http://example.org/insurance-pyramid#Fee_David"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HealthInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>HealthInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="Nb2401e9554a941778ad063894cb8aa72"/>
+    <rdfs:subClassOf rdf:nodeID="Ndc71ea00ae194908adb2b3ad6dee89c8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ExampleOfPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>ExampleOfPolicy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ManagerLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ManagerLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:subClassOf rdf:nodeID="N420beab2828243d0a1eebeace1b2f837"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Comm_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#DirectCommission"/>
+    <CommissionFromSale rdf:resource="http://example.org/insurance-pyramid#Policy_Auto_1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d9ab8f99c1d40859cc36549b0da52f5">
+    <rdf:first rdf:nodeID="N0aa40c30206f4f07a79b535671e7410c"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Branch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Branch</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Organization"/>
+    <rdfs:subClassOf rdf:nodeID="Nc6cedef199de45d1aae7e73fcbed8c2d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HighValuePolicy">
+    <owl:equivalentClass rdf:nodeID="N0281c841f26d439f96f48e72b248fcde"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>HighValuePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Fee_Filip">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <FeePaidTo rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <FeeAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</FeeAmount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6df76fc5c08542989f0f4ed24389cb7b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#LifeInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbce062a0e4be46a6a57732e2e31a50a1">
+    <rdf:first rdf:nodeID="N1e33e7b9ee294800a36a816a017f3875"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Cover_Health">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#HealthInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#OverrideCommission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>OverrideCommission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+    <rdfs:subClassOf rdf:nodeID="Nb732b5abda804d988b036aa6fc4e562d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PaysFee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>PaysFee</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Property_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#PropertyInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Property"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2022</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">800</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#InsuranceCoverage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>InsuranceCoverage</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N70b9b859f90b4bfe8e67ab4eeeb07bc8">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+    <rdf:rest rdf:nodeID="N0141d40271d940b280bcdda10c805ece"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Acme_Insurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#Anna_Regional"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#Ben_Area"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#Clara_Trainer"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#Filip_Junior"/>
+    <OffersPolicy rdf:resource="http://example.org/insurance-pyramid#Policy_Life_1"/>
+    <HasBranch rdf:resource="http://example.org/insurance-pyramid#North_Branch"/>
+    <CountryOfOperation>Germany</CountryOfOperation>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#EarnsCommission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>EarnsCommission</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#OffersPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>OffersPolicy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#RegionalManager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>RegionalManager</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:subClassOf rdf:nodeID="Nbedee33260314dd0b1460d6996386871"/>
+    <rdfs:subClassOf rdf:nodeID="N88e75c8f169346d9aa5a19d19d52e3d1"/>
+    <rdfs:subClassOf rdf:nodeID="Ne929aade088b429891a0398bbebea776"/>
+    <rdfs:subClassOf rdf:nodeID="N9ef3698da36641b89b19bbacce94a82d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1646f82d02c4497e93001e2f249c51bf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N558ece194b9d4b27a48e0448b0070741"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#CountryOfOperation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>CountryOfOperation</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HasDownline">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>HasDownline</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ExampleOfAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>ExampleOfAgent</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N492233977af545189874044b9db143d2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Health_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#HealthInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#Clara_Trainer"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Health"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2023</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1200</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#CommissionFromSale">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>CommissionFromSale</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PayingMember">
+    <owl:equivalentClass rdf:nodeID="N78b8a5fb78954ecb944a07e391f3ac38"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PayingMember</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na76881c6f7814bc98b63c70a1ef81b14">
+    <rdf:first rdf:nodeID="Nc7e683c23874493ba94fa76326296a49"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nae54090b834e4b55887e8f52f7c9a152">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N0604818210064599b88f389150940cb3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HasBranch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>HasBranch</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Branch"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#IsBranchOf"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N420beab2828243d0a1eebeace1b2f837">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#AreaManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#InsuranceCompany">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>InsuranceCompany</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Organization"/>
+    <rdfs:subClassOf rdf:nodeID="Nc30708eeb2704c67bce6cb1ecc4f52fe"/>
+    <rdfs:subClassOf rdf:nodeID="N7311637a5cec466587066fd3f79ac8c3"/>
+    <rdfs:subClassOf rdf:nodeID="N24db2fca59b8426dacb5a9fc60d526b3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SeniorAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SeniorAgent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:subClassOf rdf:nodeID="N6b2c1b0b68d14e0b89324fa82c438ee4"/>
+    <rdfs:subClassOf rdf:nodeID="Nca202fa9cf7a4e46bf14c5d215234d75"/>
+    <rdfs:subClassOf rdf:nodeID="Nfa7c79a9be4d48ed8838b0cfd6262cec"/>
+    <rdfs:subClassOf rdf:nodeID="N492233977af545189874044b9db143d2"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Filip_Junior">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Entry"/>
+    <RecruitedBy rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <PaysFee rdf:resource="http://example.org/insurance-pyramid#Fee_Filip"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Comm_2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#OverrideCommission"/>
+    <CommissionFromSale rdf:resource="http://example.org/insurance-pyramid#Policy_Auto_1"/>
+    <OverrideFrom rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2f384678965c4f6093bc3de226b2c7f0">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#PropertyInsurance"/>
+    <rdf:rest rdf:nodeID="N63394c28b0844bc7b458560c00348177"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Ben_Area">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#AreaManager"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Manager"/>
+    <RecruitedBy rdf:resource="http://example.org/insurance-pyramid#Anna_Regional"/>
+    <EarnsCommission rdf:resource="http://example.org/insurance-pyramid#Comm_4"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne9062ab2a5764997b593c5dd3587c98e">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdf:rest rdf:nodeID="N7f99b164d52c478582a2680e1dd3c954"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5eefcd16fd414545be43a5663016a9cd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N644f612780a94f2cbcc47582e2458a16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne945762936c04f5288008878e9c8d025">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9ef3698da36641b89b19bbacce94a82d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitedBy"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">0</owl:maxCardinality>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N865ccd5eafab48df96a4a87703fcdf77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#HealthInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#InsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>InsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceProduct"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#EstablishedLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EstablishedLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SeniorLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd79c6614654d44b9858dc157ef421eaa">
+    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
+    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    <owl:withRestrictions rdf:nodeID="Nbce062a0e4be46a6a57732e2e31a50a1"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N539d9a048f684313b5fc44a34f969cce">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#EntryLevel"/>
+    <rdf:rest rdf:nodeID="N1ad25b3ef81243ae94dd783005288f16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1b111d0d99354b7a91df8c11b59057bc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#RegionalManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#AreaManager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AreaManager</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:subClassOf rdf:nodeID="N76eb1b5832a04b9a86f327adc6dd8876"/>
+    <rdfs:subClassOf rdf:nodeID="Ndf45b605777642dbb54f9a42f8fa1819"/>
+    <rdfs:subClassOf rdf:nodeID="N88c44d43e3f34adeb6e71b151e49a12b"/>
+    <rdfs:subClassOf rdf:nodeID="Na5bf38aa143c4c969c828e35f22db71d"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N30ec80d1842c4b349380bd3ae33b5898">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#PremiumAmount"/>
+    <owl:someValuesFrom rdf:nodeID="Nd79c6614654d44b9858dc157ef421eaa"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d7bd506e9324b5f911a71e4f19d31f9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#PaysFee"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Comm_3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#OverrideCommission"/>
+    <CommissionFromSale rdf:resource="http://example.org/insurance-pyramid#Policy_Auto_1"/>
+    <OverrideFrom rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5bf38aa143c4c969c828e35f22db71d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Life_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#LifeInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#Anna_Regional"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Life"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2024</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2500</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PropertyInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PropertyInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="Nabdc87678a5b40b494b02dd09aa4ef5e"/>
+    <rdfs:subClassOf rdf:nodeID="N5dd37cb23dad4910b210b6b2c9b19c6b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Fee_David">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <FeePaidTo rdf:resource="http://example.org/insurance-pyramid#Clara_Trainer"/>
+    <FeeAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</FeeAmount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#StartYear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>StartYear</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#RecruitmentPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>RecruitmentPlan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0aa40c30206f4f07a79b535671e7410c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HoldsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#AutoInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>AutoInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="N00450af62f7344e4844b2286d156622b"/>
+    <rdfs:subClassOf rdf:nodeID="N6a2c89fc1de9428fa6360403b8513a00"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N775270f6b1674bf0b0b740e9d49b9e2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nabdc87678a5b40b494b02dd09aa4ef5e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#PropertyInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HasInsuranceType">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>HasInsuranceType</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#ExampleOfPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Comm_4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#OverrideCommission"/>
+    <CommissionFromSale rdf:resource="http://example.org/insurance-pyramid#Policy_Auto_1"/>
+    <OverrideFrom rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc7e683c23874493ba94fa76326296a49">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88e75c8f169346d9aa5a19d19d52e3d1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#LifeInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N68e3c564c47748a49df5923de6779d24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N539d9a048f684313b5fc44a34f969cce"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N558ece194b9d4b27a48e0448b0070741">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Sales"/>
+    <rdf:rest rdf:nodeID="N5900da1de84f4ce7a44a2f31b8277af2"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e33e7b9ee294800a36a816a017f3875">
+    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1000</xsd:minInclusive>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Cover_Travel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#TravelInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Anna_Regional">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#RegionalManager"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Top"/>
+    <ConductsActivity rdf:resource="http://example.org/insurance-pyramid#Plan_Recruit_2026"/>
+    <EarnsCommission rdf:resource="http://example.org/insurance-pyramid#Comm_5"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf282c62f0424771b8fdc1dc05f9f0ca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N70b9b859f90b4bfe8e67ab4eeeb07bc8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Level_Manager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#ManagerLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Gustav_Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8037b648e81f4d98b943e7e7eca1b3d5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#SalesTrainer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63394c28b0844bc7b458560c00348177">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#TravelInsurance"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Family_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#FamilyInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#Ben_Area"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Life"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2021</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1800</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b2c1b0b68d14e0b89324fa82c438ee4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#BelongsToLevel"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#MidLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TopRecruiter">
+    <owl:equivalentClass rdf:nodeID="Ndc357055eca146f9993f9cb8437523dc"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TopRecruiter</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7352129ea2494dd79e2cd7e94c383c91">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#RegionalManager"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Eva_Junior">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Entry"/>
+    <RecruitedBy rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <PaysFee rdf:resource="http://example.org/insurance-pyramid#Fee_Eva"/>
+    <EarnsCommission rdf:resource="http://example.org/insurance-pyramid#Comm_1"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N76eb1b5832a04b9a86f327adc6dd8876">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#BelongsToLevel"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#ManagerLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HasAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>HasAgent</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Organization"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ec365b1d92f4eb0bc51b402c4fcffac">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf2f0bafd8e244b14bb4ae7fad3821db6"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Auto_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#AutoInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Property"/>
+    <HeldBy rdf:resource="http://example.org/insurance-pyramid#Gustav_Customer"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">600</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1374d8727aae455e99de6bc0d4011db9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ConductsActivity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Recruitment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#MidLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>MidLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:subClassOf rdf:nodeID="N0e9a3879ebb54a88ad0d4642478739c1"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#FeePaidTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>FeePaidTo</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:comment>Joining fees flow upwards to the recruiter.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SalesActivities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SalesActivities</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2401e9554a941778ad063894cb8aa72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#HealthInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne929aade088b429891a0398bbebea776">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ConductsActivity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#RecruitmentPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb01a315e82e44a18aafeb45f75724f9f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#LifeInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7311637a5cec466587066fd3f79ac8c3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#RegionalManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SeniorLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SeniorLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:subClassOf rdf:nodeID="N8037b648e81f4d98b943e7e7eca1b3d5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N61f48d7196404a7fa9a129a611b9de14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#PaysFee"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2054f29b86b941be949c7565cf37eb9f">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf8b4449c35014b1c9ed564e1f4d509a3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#TravelInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Recruits">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>Recruits</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#EntryLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EntryLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:subClassOf rdf:nodeID="N775270f6b1674bf0b0b740e9d49b9e2b"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#JuniorAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>JuniorAgent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:subClassOf rdf:nodeID="N330911e23f26444680e0c28ad83db480"/>
+    <rdfs:subClassOf rdf:nodeID="Nfb60cfedf6c5473a8585b24b6a5394bf"/>
+    <rdfs:subClassOf rdf:nodeID="N1374d8727aae455e99de6bc0d4011db9"/>
+    <rdfs:subClassOf rdf:nodeID="N5267eb2f416b441fab1456fa3cc23716"/>
+    <rdfs:subClassOf rdf:nodeID="N9d7bd506e9324b5f911a71e4f19d31f9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N90fcdaabc62a4ec8969c870b9855a926">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nf33edc012e1e4067bba1d6a16eb5f62a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#RecruitCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>RecruitCount</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38df341054ac4e7ea2a7ea56c679b415">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#RegionalManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na375037a1cf241eb9f676c3889040ef0">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Payment"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N89fb2212e9f9442a8863892b8f09e864">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ConductsActivity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>ConductsActivity</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7af6d133478346aca1dd473523695aaf">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#CustomerPresentation"/>
+    <rdf:rest rdf:nodeID="Nbdf4a83750184e84a729b97f54f5bca3"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5dd37cb23dad4910b210b6b2c9b19c6b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#SeniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77d6baca8c2c4116ae0f92ec9f33c2d3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitCount"/>
+    <owl:someValuesFrom rdf:nodeID="N5f4d5948dfa340979f0869ac2edc6457"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0604818210064599b88f389150940cb3">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#LifeInsurance"/>
+    <rdf:rest rdf:nodeID="Nf4a6c8dc2a814143a1308888cda3e350"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8221212286a44909b79614b01c821a68">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#FamilyInsurancePolicy"/>
+    <rdf:rest rdf:nodeID="Nc9cdbcfee31b435daa7d12b15eb2a48b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbb282e37a916415fb68f67e9bf239e6a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ConductsActivity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#TrainingProgram"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc30708eeb2704c67bce6cb1ecc4f52fe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Clara_Trainer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#SalesTrainer"/>
+    <BelongsToLevel rdf:resource="http://example.org/insurance-pyramid#Level_Senior"/>
+    <RecruitedBy rdf:resource="http://example.org/insurance-pyramid#Ben_Area"/>
+    <EarnsCommission rdf:resource="http://example.org/insurance-pyramid#Comm_3"/>
+    <RecruitCount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</RecruitCount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HasUpline">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+    <rdfs:label>HasUpline</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#HasDownline"/>
+    <rdfs:comment>Everyone above an agent in the recruitment chain.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PyramidLevels">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PyramidLevels</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Compliance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Compliance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#ServiceActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Sales">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Sales</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb732b5abda804d988b036aa6fc4e562d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#OverrideFrom"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbdf4a83750184e84a729b97f54f5bca3">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#RecruitmentPlan"/>
+    <rdf:rest rdf:nodeID="Na1a2c6f4b4e84f4b9babf84bc7b4c5df"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SalesTrainer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SalesTrainer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:subClassOf rdf:nodeID="N81c46c3e412547ff8e954455ed633801"/>
+    <rdfs:subClassOf rdf:nodeID="N865ccd5eafab48df96a4a87703fcdf77"/>
+    <rdfs:subClassOf rdf:nodeID="Nbb282e37a916415fb68f67e9bf239e6a"/>
+    <rdfs:subClassOf rdf:nodeID="Ne945762936c04f5288008878e9c8d025"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb12fa25ec8164440bd3c9d239ccbd4cd">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#OverrideCommission"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#FamilyInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>FamilyInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="N6df76fc5c08542989f0f4ed24389cb7b"/>
+    <rdfs:subClassOf rdf:nodeID="Ne14a2a761e2a467e9177f30e0426d4a3"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Agent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Agent</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#IsBranchOf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>IsBranchOf</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Branch"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N496a408ec63f404ab608622f516e2d32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#FeePaidTo"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N976abb89fd444d58a03b02befb49df57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nd3c978c020934f4f9e982fda85712f83"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#DirectCommission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>DirectCommission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Commission"/>
+    <rdfs:subClassOf rdf:nodeID="N234e26d9db93427ba5addc9ac2d2ae00"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N24db2fca59b8426dacb5a9fc60d526b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#OffersPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#LifeInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3c7447ca86a648469eaaeba85404c4e8">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdf:rest rdf:nodeID="Nb2227c28c5134696954a2f73c873e161"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb2227c28c5134696954a2f73c873e161">
+    <rdf:first rdf:nodeID="N61f48d7196404a7fa9a129a611b9de14"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb121165ecdaa4acb9f7a602bb5928343">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Organization"/>
+    <rdf:rest rdf:nodeID="Na5e644f98f7444ba80316b46632074d6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc9cdbcfee31b435daa7d12b15eb2a48b">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#TravelInsurancePolicy"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#JoiningFee">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>JoiningFee</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Payment"/>
+    <rdfs:subClassOf rdf:nodeID="N496a408ec63f404ab608622f516e2d32"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HoldsPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>HoldsPolicy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Customer"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#HeldBy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Cover_Life">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#LifeInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SoldByAgent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>SoldByAgent</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne14a2a761e2a467e9177f30e0426d4a3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#AreaManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2f10745df2e84b5ba9063ae12381a6e1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nfb8ad54d9ac24e609a5541902fd08f5c"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2f0bafd8e244b14bb4ae7fad3821db6">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+    <rdf:rest rdf:nodeID="N9f42a033cb54484aae4df102ef797c15"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc6cedef199de45d1aae7e73fcbed8c2d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#SeniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf2156fc022964cf89bddd80c7f24db06">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdf:rest rdf:nodeID="Nb9395dee7ad64aa48a18ac60965a3344"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndf45b605777642dbb54f9a42f8fa1819">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#FamilyInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#North_Branch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#Branch"/>
+    <HasAgent rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a2c89fc1de9428fa6360403b8513a00">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Person">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Person</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb0309b36d76d4b179e722e4a4b9bc6f8">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdf:rest rdf:nodeID="N13f9c146895844339e7cf94edcc7d93f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Comm_5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#OverrideCommission"/>
+    <CommissionFromSale rdf:resource="http://example.org/insurance-pyramid#Policy_Auto_1"/>
+    <OverrideFrom rdf:resource="http://example.org/insurance-pyramid#Eva_Junior"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Commission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Commission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Payment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Cover_Property">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#PropertyInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#FeeAmount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdfs:label>FeeAmount</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N00450af62f7344e4844b2286d156622b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#HasInsuranceType"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#PropertyInsurance"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N78b8a5fb78954ecb944a07e391f3ac38">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="N3c7447ca86a648469eaaeba85404c4e8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf33edc012e1e4067bba1d6a16eb5f62a">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdf:rest rdf:nodeID="N2054f29b86b941be949c7565cf37eb9f"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0e9a3879ebb54a88ad0d4642478739c1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfAgent"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#SeniorAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f99b164d52c478582a2680e1dd3c954">
+    <rdf:first rdf:nodeID="N77d6baca8c2c4116ae0f92ec9f33c2d3"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb60cfedf6c5473a8585b24b6a5394bf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#AutoInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd3c978c020934f4f9e982fda85712f83">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Customer"/>
+    <rdf:rest rdf:nodeID="N0d9ab8f99c1d40859cc36549b0da52f5"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N177ff8b617fa423e9d5e080eeb4af8a8">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#AreaManager"/>
+    <rdf:rest rdf:nodeID="N7352129ea2494dd79e2cd7e94c383c91"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb38fea7bd31d4540b61ba5bae13dd1aa">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#DirectCommission"/>
+    <rdf:rest rdf:nodeID="Nb12fa25ec8164440bd3c9d239ccbd4cd"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#SellsPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>SellsPolicy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TravelInsurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TravelInsurance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdfs:subClassOf rdf:nodeID="N12eda187e09142c192063d34cd6065d0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na5e644f98f7444ba80316b46632074d6">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#InsuranceProduct"/>
+    <rdf:rest rdf:nodeID="Nf2156fc022964cf89bddd80c7f24db06"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9395dee7ad64aa48a18ac60965a3344">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Activity"/>
+    <rdf:rest rdf:nodeID="Na375037a1cf241eb9f676c3889040ef0"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TravelInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TravelInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="Nf8b4449c35014b1c9ed564e1f4d509a3"/>
+    <rdfs:subClassOf rdf:nodeID="N89fb2212e9f9442a8863892b8f09e864"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda3dce3705da4fd4b7b1df122a7923c3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="Nb38fea7bd31d4540b61ba5bae13dd1aa"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#LifeInsurancePolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>LifeInsurancePolicy</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+    <rdfs:subClassOf rdf:nodeID="N7b30ad133039467193047d07c6aeb44a"/>
+    <rdfs:subClassOf rdf:nodeID="N1b111d0d99354b7a91df8c11b59057bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#RecruitedBy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+    <rdfs:label>RecruitedBy</rdfs:label>
+    <rdfs:domain rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <rdfs:range rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+    <owl:inverseOf rdf:resource="http://example.org/insurance-pyramid#Recruits"/>
+    <rdfs:subPropertyOf rdf:resource="http://example.org/insurance-pyramid#HasUpline"/>
+    <rdfs:comment>Direct recruiter of an agent (each agent has at most one).</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nca202fa9cf7a4e46bf14c5d215234d75">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SellsPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#PropertyInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#CustomerPresentation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CustomerPresentation</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ClaimsHandling">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ClaimsHandling</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#ServiceActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:comment>Educational model of an insurance company organised as a pyramid (multi-level) recruitment scheme: agents recruit agents, pay joining fees upwards and earn override commissions on the sales of their downline.</rdfs:comment>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1317a54b65e45aab6883764f71cac4e">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#PolicyPremium"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Fee_Eva">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <FeePaidTo rdf:resource="http://example.org/insurance-pyramid#David_Senior"/>
+    <FeeAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">500</FeeAmount>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#ServiceActivities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ServiceActivities</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Activity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#LifeInsurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>LifeInsurance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdfs:subClassOf rdf:nodeID="Nb01a315e82e44a18aafeb45f75724f9f"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Level_Entry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#EntryLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PropertyInsurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PropertyInsurance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdfs:subClassOf rdf:nodeID="N6cfc9580b48b4be89bd8d20d526beb54"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N13f9c146895844339e7cf94edcc7d93f">
+    <rdf:first rdf:nodeID="N30ec80d1842c4b349380bd3ae33b5898"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Level_Mid">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#MidLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TrainingProgram">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TrainingProgram</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Customer</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N88c44d43e3f34adeb6e71b151e49a12b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ConductsActivity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#CustomerPresentation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef3d157aff474c23a7758183e073e647">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+    <owl:members rdf:nodeID="N58678780fbd6483d89568dd10a02e8bc"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6cfc9580b48b4be89bd8d20d526beb54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#PropertyInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Payment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Payment</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5900da1de84f4ce7a44a2f31b8277af2">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Recruitment"/>
+    <rdf:rest rdf:nodeID="N7af6d133478346aca1dd473523695aaf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policyholder">
+    <owl:equivalentClass rdf:nodeID="N976abb89fd444d58a03b02befb49df57"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Policyholder</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#InsuranceProduct">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>InsuranceProduct</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ad25b3ef81243ae94dd783005288f16">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#MidLevel"/>
+    <rdf:rest rdf:nodeID="Nc34cefe632154c5f815f121059d9b6bf"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#PolicyPremium">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PolicyPremium</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#Payment"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8106d011ddce4720b3a5e8d04bf2ba76">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#AutoInsurancePolicy"/>
+    <rdf:rest rdf:nodeID="N8221212286a44909b79614b01c821a68"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfa7c79a9be4d48ed8838b0cfd6262cec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ConductsActivity"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Sales"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Policy_Travel_1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#TravelInsurancePolicy"/>
+    <SoldByAgent rdf:resource="http://example.org/insurance-pyramid#Filip_Junior"/>
+    <HasInsuranceType rdf:resource="http://example.org/insurance-pyramid#Cover_Travel"/>
+    <StartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2025</StartYear>
+    <PremiumAmount rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</PremiumAmount>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5267eb2f416b441fab1456fa3cc23716">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#RecruitedBy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Plan_Recruit_2026">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#RecruitmentPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9f42a033cb54484aae4df102ef797c15">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#ServiceActivities"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81c46c3e412547ff8e954455ed633801">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#BelongsToLevel"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#SeniorLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2850a59281e6420682721f6ad3cd4252">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#HealthInsurancePolicy"/>
+    <rdf:rest rdf:nodeID="Nf21597b7c0fe4f67bb20d6d3b7f54b2e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncee754d9814740da98b4a352c91d99ea">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#TopLevel"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#HealthInsurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>HealthInsurance</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#InsuranceCoverage"/>
+    <rdfs:subClassOf rdf:nodeID="Ndb5f78f5240241c881b6a9405f2ed60b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nfb8ad54d9ac24e609a5541902fd08f5c">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#JuniorAgent"/>
+    <rdf:rest rdf:nodeID="N6daf2a2b6d47419f8977883b2b44c625"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Activity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Activity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08f015384772441abe3e1c2f5e994d74">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#ManagerLevel"/>
+    <rdf:rest rdf:nodeID="Ncee754d9814740da98b4a352c91d99ea"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Level_Senior">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#EstablishedLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N98663814042c412c855cbd42e86219ee">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#SalesTrainer"/>
+    <rdf:rest rdf:nodeID="N177ff8b617fa423e9d5e080eeb4af8a8"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#TopLevel">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TopLevel</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#PyramidLevels"/>
+    <rdfs:subClassOf rdf:nodeID="N38df341054ac4e7ea2a7ea56c679b415"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N644f612780a94f2cbcc47582e2458a16">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#InsuranceCompany"/>
+    <rdf:rest rdf:nodeID="N0b42dab009874740ae3ad51a0efa9329"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndb5f78f5240241c881b6a9405f2ed60b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#HealthInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc357055eca146f9993f9cb8437523dc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Ne9062ab2a5764997b593c5dd3587c98e"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0b42dab009874740ae3ad51a0efa9329">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Branch"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc71ea00ae194908adb2b3ad6dee89c8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#SoldByAgent"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#SalesTrainer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N58678780fbd6483d89568dd10a02e8bc">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#Person"/>
+    <rdf:rest rdf:nodeID="Nb121165ecdaa4acb9f7a602bb5928343"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbedee33260314dd0b1460d6996386871">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#BelongsToLevel"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#TopLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf4a6c8dc2a814143a1308888cda3e350">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#HealthInsurance"/>
+    <rdf:rest rdf:nodeID="N2f384678965c4f6093bc3de226b2c7f0"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf21597b7c0fe4f67bb20d6d3b7f54b2e">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#PropertyInsurancePolicy"/>
+    <rdf:rest rdf:nodeID="N8106d011ddce4720b3a5e8d04bf2ba76"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Organization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Organization</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc34cefe632154c5f815f121059d9b6bf">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#SeniorLevel"/>
+    <rdf:rest rdf:nodeID="N08f015384772441abe3e1c2f5e994d74"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6daf2a2b6d47419f8977883b2b44c625">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#SeniorAgent"/>
+    <rdf:rest rdf:nodeID="N98663814042c412c855cbd42e86219ee"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N330911e23f26444680e0c28ad83db480">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#BelongsToLevel"/>
+    <owl:allValuesFrom rdf:resource="http://example.org/insurance-pyramid#EntryLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N12eda187e09142c192063d34cd6065d0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#ExampleOfPolicy"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#TravelInsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Recruitment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Recruitment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://example.org/insurance-pyramid#SalesActivities"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Level_Top">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#TopLevel"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://example.org/insurance-pyramid#Hanna_Customer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
+    <rdf:type rdf:resource="http://example.org/insurance-pyramid#Customer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0281c841f26d439f96f48e72b248fcde">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nb0309b36d76d4b179e722e4a4b9bc6f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N234e26d9db93427ba5addc9ac2d2ae00">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://example.org/insurance-pyramid#CommissionFromSale"/>
+    <owl:someValuesFrom rdf:resource="http://example.org/insurance-pyramid#InsurancePolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na1a2c6f4b4e84f4b9babf84bc7b4c5df">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#TrainingProgram"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0141d40271d940b280bcdda10c805ece">
+    <rdf:first rdf:resource="http://example.org/insurance-pyramid#JoiningFee"/>
+    <rdf:rest rdf:nodeID="Na1317a54b65e45aab6883764f71cac4e"/>
+  </rdf:Description>
+</rdf:RDF>
